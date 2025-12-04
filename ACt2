@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rules of Survival Game Poster</title>
+    <style>
+        .poster-container {
+            border: 2px solid #E20000;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 500px;
+            font-family: 'Arial Black', sans-serif;
+            background-color: #ffffff; 
+            color: #000000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+            line-height: 1.6;
+        }
+        h1 {
+            color: #E20000;
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        h2 {
+            color: #E20000;
+            border-bottom: 2px solid #E20000;
+            padding-bottom: 5px;
+            margin-top: 25px;
+            font-size: 1.5em;
+        }
+        p {
+            margin-bottom: 10px;
+        }
+        ul {
+            list-style-type: square;
+            margin-left: 20px;
+            color: #444444;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .closing-paragraph {
+            margin-top: 20px;
+            border-top: 1px solid #E20000;
+            padding-top: 15px;
+            font-style: italic;
+            text-align: center;
+            font-size: 0.9em;
+            color: #555; 
+        }
+        .tagline {
+            text-align: center;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="poster-container">
+        <h1>Rules of Survival</h1>
+        <p class="tagline">FIGHT TO BE THE LAST ONE STANDING.</p>
+
+        <p>I chose this because I loved this game when I was a junior high student, back when I was in Grade 7. This layout focuses on creating a game poster using common elements of the Battle Royale genre, emphasizing action, features, and the nature of the game.</p>
+
+        <h2>Overview: The Battleground Awaits</h2>
+
+        <p>Rules of Survival was a pioneering free-to-play massive multiplayer online battle royale game where up to 300 players are dropped onto a massive island. Players must scavenge for weapons, gear, and vehicles while a safe zone constantly shrinks, forcing confrontation until only one person or team remains victorious.</p>
+
+        <h2>What You Should Know</h2>
+
+        <ul>
+            <li>Massive Scale: The game featured expansive maps, including an 8x8 km map designed for 300 players.</li>
+            <li>Multi-Platform: It was available on PC, iOS, and Android.</li>
+            <li>Tactical Gameplay: Success relies on a blend of stealth, planned movement, and combat strategy.</li>
+            <li>Game Status: Note that the official servers for <i>Rules of Survival</i> were permanently shut down on June 27, 2022.</li>
+        </ul>
+
+        <h2>Why I Recommend It (As a Legacy Title)</h2>
+
+        <p>While the online servers are no longer active, the game is historically significant as one of the early major players in the mobile battle royale boom. For those interested in game design archives or exploring the origins of the genre, accessing the offline version offers a valuable look into its mechanics and large-scale ambitions.</p>
+
+        <p class="closing-paragraph">Explore the legacy of a battle royale pioneer. The fight is over, but the history remains.</p>
+    </div>
+
+</body>
+</html>
